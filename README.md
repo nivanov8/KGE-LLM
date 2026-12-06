@@ -70,7 +70,7 @@ Results reported in the paper on **2,000 held-out FB15k-237 examples**, using GP
 
 Hits@k measures how often the correct entity appears in the top k results; MRR rewards higher-ranked correct answers.
 
-**Takeaway:** alignment improves retrieval, but HyTE remains behind established graph embedding methods. The paper cites TransE (MRR 0.294) and RotatE (0.338) from published benchmark results; these are context, not a matched rerun. Generation mismatch, limited training data, and in-batch negatives remain the main constraints. See paper §4–5 for comparisons and limitations.
+**Takeaway:** alignment improves retrieval, but HyTE remains behind established graph embedding methods like TransE (MRR 0.294) and RotatE (0.338). Generation mismatch, limited training data, and in-batch negatives remain the main constraints. See paper §4–5 for comparisons and limitations.
 
 ## Code guide
 
